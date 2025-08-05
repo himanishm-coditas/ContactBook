@@ -1,0 +1,26 @@
+[
+  {
+    "firstName": "John",
+    "lastName": "Appleseed",
+    "contactNumber": 1234567890,
+    "companyName": "Apple"
+  },
+  {
+    "firstName": "Kate",
+    "lastName": "Bell",
+    "contactNumber": 9876543210,
+    "companyName": "Google"
+  },
+  {
+    "firstName": "Anna",
+    "lastName": "Haro",
+    "contactNumber": 1122334455,
+    "companyName": "Meta"
+  },
+  {
+    "firstName": "David",
+    "lastName": "Taylor",
+    "contactNumber": 5566778899,
+    "companyName": "Amazon"
+  }
+]
